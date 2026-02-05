@@ -42,29 +42,29 @@
     "@feathersjs/errors": "^4.5.11",
     "@feathersjs/express": "^4.5.11",
     "@feathersjs/feathers": "^4.5.11",
-    "@feathersjs/socketio": "^4.5.11",
+    "@feathersjs/socketio": "^5.0.37",
     "@feathersjs/transport-commons": "^4.5.11",
     "@vendia/serverless-express": "^4.3.9",
-    "compression": "^1.7.4",
+    "compression": "^1.8.1",
     "cors": "^2.8.5",
     "dayjs": "^1.10.6",
     "dotenv": "^10.0.0",
     "feathers-findone": "^1.0.2",
     "feathers-hooks-common": "^5.0.6",
-    "feathers-mongoose": "^8.3.3",
+    "feathers-mongoose": "^8.5.1",
     "helmet": "^4.6.0",
     "lodash": "^4.17.21",
-    "mongodb": "^4.1.0",
+    "mongodb": "^4.17.0",
     "mongodb-core": "^3.2.7",
-    "mongoose": "^5.13.7",
+    "mongoose": "^9.1.2",
     "serve-favicon": "^2.5.0",
     "winston": "^3.3.3"
   },
   "devDependencies": {
-    "axios": "^0.21.1",
+    "axios": "^0.30.2",
     "eslint": "^7.32.0",
     "jest": "^27.0.6",
-    "nodemon": "^2.0.12",
-    "serverless-offline": "^8.0.0"
+    "nodemon": "^2.0.22",
+    "serverless-offline": "^14.4.0"
   }
 }
